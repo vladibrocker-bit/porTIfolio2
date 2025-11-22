@@ -1,0 +1,67 @@
+:root{
+    --cor-primaria: #c46060;
+    --cor-secundaria: #4c27d4;
+    --cor-texto: #FFFFFC;
+    --cor-texto-invertido: #000000;
+    --cor-texto-invertido-secundario: #2e2c2c;
+    --cor-fundo: #2f2d30;
+    --cor-fundo-secundario: black;
+}
+
+.temaClaro{
+    --cor-primaria: #613F75;
+    --cor-secundaria: #543765;
+    --cor-texto: #000000;
+    --cor-texto-invertido: #FFFFFC;
+    --cor-texto-invertido-secundario: lightgrey;
+    --cor-fundo: #FFFFFC;
+    --cor-fundo-secundario:lightgrey;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#home, #servicos, #sobreMim, #projetos{
+scroll-margin-top: 80px;
+}
+
+.texto{
+    color: var(--cor-texto);
+}
+
+.texto-inverso{
+    color: var(--cor-texto-invertido);
+}
+
+.texto-inverso:hover, .texto-inverso:active, .texto-inverso:focus{
+    color: var(--cor-texto-invertido-secundario);
+}
+
+.destaque{
+    color: var(--cor-primaria);
+}
+
+.fundo-interagivel, .fundo-destaque{
+    background-color: var(--cor-primaria);
+}
+
+.fundo-interagivel:hover{
+    background-color: var(--cor-secundaria);
+}
+
+.fundo{
+    background-color: var(--cor-fundo);
+}
+
+.fundo-secundario{
+    background-color: var(--cor-fundo-secundario);
+}
+
+.fundo-secundario, .fundo, .fundo-interagivel, .fundo-destaque{
+    transition: background-color ease 0.5s;
+}
+
+.texto, .destaque{
+    transition: color ease 0.5s;
+}

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PortIFolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body id="body" class="pt-5 fundo">
+    <header class="container py-3 border-bottom fixed-top fundo">
+      <nav
+        class="container d-flex flex-wrap-reverse navbar navbar-expand-lg navbar-dark"
+      >
+        <div class="collapse navbar-collapse" id="conteudoNavbar">
+          <ul class="navbar-nav me-auto gap-2 my-2">
+            <li class="nav-item">
+              <a href="#" class="nav-link px-2 rounded texto-inverso fundo-interagivel">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#servicos" class="nav-link px-2 rounded texto-inverso fundo-interagivel">Serviços</a>
+            </li>
+            <li class="nav-item">
+              <a href="#sobreMim" class="nav-link px-2 rounded texto-inverso fundo-interagivel">Sobre mim</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projetos" class="nav-link px-2 rounded texto-inverso fundo-interagivel">Projetos</a>
+            </li>
+          </ul>
+        </div>
+        <button
+          class="navbar-toggler fundo-interagivel"
+          type="button"
+          data-toggle="collapse"
+          data-target="#conteudoNavbar"
+          aria-controls="conteudoNavbar"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <button id="botaoInversao" class="btn fundo-interagivel">
+          <i id="iconeTroca" class="bi bi-moon-fill texto-inverso"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <div id="home" class="container py-5">
+        <div class="row justify-content-around row-cols-lg-2 border-bottom">
+          <div class="col py-5">
+            <h2 class="texto">Olá, eu sou</h2>
+            <h2 class="texto">
+              <strong class="destaque">Vladi Brocker</strong>
+            </h2>
+            <h2 class="texto">
+              Um <strong>Desenvolvedor de softwares</strong>
+            </h2>
+            <p class="texto">
+             Desenvolvedor de Sistemas proativo e orientado para resultados, com 20 anos de experiência em 
+             desenvolvimento de aplicações web/móveis. Especialista nas tecnologias. 
+             Histórico comprovado na entrega de soluções eficientes que otimizam processos e 
+             geram valor de negócio. Busco uma oportunidade desafiadora para aplicar minhas habilidades 
+             e contribuir para o sucesso da equipe."
+            </p>
+            <a href="mailto:vladibrocker@gmail.com" class="py-2 px-3 rounded fundo-interagivel texto-inverso">
+              Meu contato
+            </a>
+          </div>
+          <div class="col py-5">
+            <div class="container">
+              <img
+                src="/static/vb.jpeg"
+                class="d-block mx-lg-auto img-fluid"
+                width="400"
+                style="min-width: 200px"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="servicos" class="container border-bottom">
+          <p class="texto pt-5">- Serviços</p>
+          <h2 class="texto">Lorem ipsum</h2>
+          <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+              <div
+                class="feature-icon d-inline-flex p-2 rounded-3 fundo-destaque"
+              >
+                <img src="./static/back.png" alt="Imagem" style="width: 70px" />
+              </div>
+              <h3 class="texto pt-2">Desenvolvedor Back-End</h3>
+              <p class="texto">
+                Desenvolvedor back-end em início de carreira, 
+                com paixão por resolver problemas complexos e construir sistemas eficientes. 
+                Possuo conhecimento sólido em bancos de dados.
+              </p>
+            </div>
+            <div class="feature col">
+              <div
+                class="feature-icon d-inline-flex p-2 rounded-3 fundo-destaque"
+              >
+                <img
+                  src="./static/front.png"
+                  alt="Imagem"
+                  style="width: 70px"
+                />
+              </div>
+              <h3 class="texto pt-2">Desenvolvedor Front-End</h3>
+              <p class="texto">
+                Desenvolvedor Front-end em início de carreira, 
+                com paixão por resolver problemas complexos e construir sistemas eficientes. 
+                Possuo conhecimento sólido em bancos de dados.
+              </p>
+            </div>
+            <div class="feature col">
+              <div
+                class="feature-icon d-inline-flex p-2 rounded-3 fundo-destaque"
+              >
+                <img src="./static/bd.png" alt="Imagem" style="width: 70px" />
+              </div>
+              <h3 class="texto pt-2">Analista de Banco de dados</h3>
+              <p class="texto">
+                Desenvolvedor DBA em início de carreira, 
+                com paixão por resolver problemas complexos e construir sistemas eficientes. 
+                Possuo conhecimento sólido em bancos de dados.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="sobreMim" class="container border-bottom">
+          <p class="texto pt-5">- Sobre mim</p>
+          <div class="container row justify-content-around row-cols-lg-2">
+            <div class="col py-5">
+              <div class="container d-flex justify-content-center">
+                <img
+                  src="/static/vb.jpeg"
+                  class="d-block mx-lg-auto img-fluid"
+                  width="400"
+                  style="min-width: 200px"
+                />
+              </div>
+            </div>
+            <div class="col-12 row-cols-1 align-items-md-center py-5">
+              <h2 class="texto">
+                Quem é <strong class="destaque">Vladi Brocker?</strong>
+              </h2>
+              <p class="texto">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Repellat magnam iure enim! Eum mollitia impedit quam ea minus.
+              </p>
+              <div class="row g-4 py-5 row-cols-1 row-cols-lg-2">
+                <div class="col">
+                  <h3 class="texto">20+</h3>
+                  <h3 class="texto">Projetos terminados</h3>
+                </div>
+                <div class="col">
+                  <h3 class="texto">5+</h3>
+                  <h3 class="texto">APIs Criadas</h3>
+                </div>
+              </div>
+              <a
+                href="SeuCurriculumVitae.pdf"
+                class="link fundo-interagivel py-2 px-3 rounded-1 texto-inverso"
+                 download>Download CV</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="projetos" class="container">
+        <p class="texto pt-5 pb-3">- Projetos</p>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card mb-4">
+              <img
+                class="card-img-top rounded-top"
+                src="./static/image.png"
+                style="height: 400px; object-fit: contain"
+              />
+              <div class="card-body rounded-bottom fundo-secundario">
+                <h2 class="card-text texto">
+                  Projeto: <strong class="destaque">TIC-TAC-TOE</strong>
+                </h2>
+                <p class="card-text texto">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel
+                  possimus esse ab, veritatis ipsam repellendus pariatur
+                  consequatur.
+                </p>
+                <div class="d-flex justify-content-center">
+                  <a href="https://github.com" class="link py-2 px-3 rounded fundo-interagivel texto-inverso">
+                    Ir para o Github</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card mb-4">
+              <img
+                class="card-img-top rounded-top"
+                src="./static/image.png"
+                style="height: 400px; object-fit: contain"
+              />
+              <div class="card-body rounded-bottom fundo-secundario">
+                <h2 class="card-text texto">
+                  Projeto: <strong class="destaque">TIC-TAC-TOE</strong>
+                </h2>
+                <p class="card-text texto">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel
+                  possimus esse ab, veritatis ipsam repellendus pariatur
+                  consequatur.
+                </p>
+                <div class="d-flex justify-content-center">
+                  <a href="https://github.com" class="link py-2 px-3 rounded fundo-interagivel texto-inverso">
+                    Ir para o Github</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card mb-4">
+              <img
+                class="card-img-top rounded-top"
+                src="./static/image.png"
+                style="height: 400px; object-fit: contain"
+              />
+              <div class="card-body rounded-bottom fundo-secundario">
+                <h2 class="card-text texto">
+                  Projeto: <strong class="destaque">TIC-TAC-TOE</strong>
+                </h2>
+                <p class="card-text texto">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel
+                  possimus esse ab, veritatis ipsam repellendus pariatur
+                  consequatur.
+                </p>
+                <div class="d-flex justify-content-center">
+                  <a href="https://github.com" class="link py-2 px-3 rounded fundo-interagivel texto-inverso">
+                    Ir para o Github</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="pt-5 my-5 border-top">
+      <div class="container d-flex justify-content-center">
+        <p class="texto">Created by the @vladibrocker.</p>
+      </div>
+    </footer>
+  </body>
+  <script
+    src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+    integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+    integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+    crossorigin="anonymous"
+  ></script>
+  <script src="script.js"></script>
+</html>
